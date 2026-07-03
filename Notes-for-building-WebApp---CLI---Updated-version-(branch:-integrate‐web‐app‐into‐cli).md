@@ -1,7 +1,7 @@
 * After download, checkout correct branch:
 
-> ...% cd CyberDefense
-> ...% git checkout integrate-web-app-into-cli 
+> ...$ cd CyberDefense
+> ...$ git checkout integrate-web-app-into-cli 
 
 * Recommended: setup and initialize a separate python venv
 
