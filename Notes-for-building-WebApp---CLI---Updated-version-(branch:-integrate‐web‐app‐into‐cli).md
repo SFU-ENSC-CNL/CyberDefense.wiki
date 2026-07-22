@@ -1,8 +1,7 @@
-* After download, checkout correct branch:
+* After download
 
 > ...% cd CyberDefense
 >
-> ...% git checkout integrate-web-app-into-cli 
 
 * Recommended: setup and initialize a separate python venv
 
@@ -47,5 +46,10 @@ We now use a C++ tool that is included in the source (mrtprocessor) that uses CM
 * Run Flask:
 
 >...% flask run
+
+* Run command line version:
+
+> ...% export PYTHONPATH=src
+> ...% python cyberdefense.py -h
 
 
