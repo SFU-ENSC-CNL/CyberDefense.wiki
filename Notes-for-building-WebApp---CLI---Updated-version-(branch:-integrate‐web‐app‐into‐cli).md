@@ -50,6 +50,21 @@ We now use a C++ tool that is included in the source (mrtprocessor) that uses CM
 * Run command line version:
 
 > ...% export PYTHONPATH=src
+>
 > ...% python cyberdefense.py -h
+
+A typical complete run would look like:
+
+> ...% python cyberdefense.py download -b 20050524 -e 20050525
+>
+> ...% python cyberdefense.py extract -b 20050524 -e 20050525
+>
+> ...% python cyberdefense.py labelgen --ab 20050525T0400 --ae 20050525T1200
+>
+> ...% python cyberdefense.py partition -c 60 --rrnseq 20
+>
+> ...% python cyberdefense.py train -c 60
+>
+> ...% python cyberdefense.py run -c 60
 
 
