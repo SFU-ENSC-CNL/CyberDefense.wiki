@@ -55,9 +55,9 @@ We now use a C++ tool that is included in the source (mrtprocessor) that uses CM
 
 A typical complete run would look like:
 
-> ...% python cyberdefense.py download -b 20050524 -e 20050525
+> ...% python cyberdefense.py download -b 20050524 -e 20050526
 >
-> ...% python cyberdefense.py extract -b 20050524 -e 20050525
+> ...% python cyberdefense.py extract -b 20050524 -e 20050526
 >
 > ...% python cyberdefense.py labelgen --ab 20050525T0400 --ae 20050525T1200
 >
